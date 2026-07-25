@@ -11,7 +11,7 @@
 window.DASHBOARD_DATA = {
   profile: {
     name: "Xena",
-    lang: "Laravel、Django、Docker、ASP.NET MVC、Java、C++、C#、VB、MSSQL、MYSQL",
+    lang: "Laravel、Django、Docker、ASP.NET MVC、Java、C++、C#、VB、MSSQL、MYSQL、React.js、Vue.js、Node.js、Python、PHP、JavaScript、TypeScript、HTML、CSS",
   },
   sections: [
     {
